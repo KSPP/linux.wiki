@@ -16,10 +16,10 @@ A short list of things to keep in mind when designing self-protection features:
 
 Specific details on the project:
 
-* [[Kernel Self Protection Project/Get Involved|Get Involved]]
-* [[Kernel Self Protection Project/Work|Areas of Work Needed]]
-* [[Kernel Self Protection Project/Recommended_Settings|Recommended Kernel Settings]]
-* [[Kernel Self Protection Project/Patch_Tracking|Patch Tracking]]
+* [[Get Involved]]
+* [[Work|Areas of Work Needed]]
+* [[Recommended Kernel Settings]]
+* [[Patch Tracking]]
 
 = Documentation =
 
