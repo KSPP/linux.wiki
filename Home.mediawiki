@@ -1,0 +1,31 @@
+= Mission Statement =
+
+This project starts with the premise that [https://lwn.net/Articles/410606/ kernel bugs have a very long lifetime], and that the kernel must be designed in ways to protect against these flaws. We must think of [http://lwn.net/Articles/662219/ security beyond fixing bugs]. As a community, we already find and fix individual bugs via static checkers (compiler flags, [http://smatch.sourceforge.net/ smatch], [http://coccinelle.lip6.fr/ coccinelle], [https://scan.coverity.com/projects/linux?tab=overview coverity]) and dynamic checkers (kernel configs, [http://codemonkey.org.uk/projects/trinity/ trinity], [https://www.kernel.org/doc/Documentation/kasan.txt KASan]). Those efforts are important and on-going, but if we want to protect our [http://www.techspot.com/news/57228-google-shows-off-new-version-of-android-announces-1-billion-active-monthly-users.html billion Android phones], our [http://www.zdnet.com/article/2014-the-year-of-the-linux-car/ cars], the [https://training.linuxfoundation.org/why-our-linux-training/training-reviews/linux-foundation-training-prepares-the-international-space-station-for-linux-migration International Space Station], and everything else running Linux, we must get proactive defensive technologies built into the upstream Linux kernel. We need the kernel to [http://kernsec.org/files/lss2015/giant-bags-of-mostly-water.pdf fail safely, instead of just running safely].
+
+These kinds of protections have existed for years in the external projects and in piles of academic papers. For various social, cultural, and technical reasons, they have not made their way into the upstream kernel, and this project seeks to change that. Our focus is on kernel self-protection, rather than kernel-supported userspace protections. The goal is to eliminate classes of bugs and eliminate methods of exploitation.
+
+= Principles =
+A short list of things to keep in mind when designing self-protection features:
+
+* Patience and an open mind will be needed. We're all trying to make Linux better, so let's stay focused on the results.
+* Upstream development is evolutionary, not revolutionary, which means it can sometimes take time for features to become fully realized.
+* Features will be more than finding bugs, and should be active at run-time to catch previously unknown flaws.
+* Features will not be developer-"opt-in". When a feature is enabled at build time, it should work for all code built into the kernel (which has the side-effect of also covering out-of-tree code, like in vendor forks).
+
+= Details =
+
+Specific details on the project:
+
+* [[Get Involved]]
+* [[Work|Areas of Work Needed]]
+* [[Recommended Settings|Recommended Kernel Settings]]
+* [[Patch Tracking]]
+
+= Additional Documentation =
+
+For kernel protections already in upstream (or under active development) that have specific documentation:
+
+* [https://www.kernel.org/doc/html/latest/security/self-protection.html Self-Protection Guidelines]
+* [[Kernel_Protections/refcount_t|refcount_t]] Kernel reference counter overflow protection
+* [https://samsung.github.io/kspp-study/ Analysis on Kernel Self-Protection: Understanding Security and Performance Implication] ([https://github.com/Samsung/kspp-study github])
+
