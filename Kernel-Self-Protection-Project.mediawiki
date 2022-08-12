@@ -18,7 +18,7 @@ Specific details on the project:
 
 * [[Get Involved]]
 * [[Work|Areas of Work Needed]]
-* [[Recommended Kernel Settings]]
+* [[Recommended Settings|Recommended Kernel Settings]]
 * [[Patch Tracking]]
 
 = Documentation =
