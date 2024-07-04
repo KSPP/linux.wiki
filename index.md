@@ -1,3 +1,7 @@
+Reminder: github wiki doesn't have folder support
+
+
+
 # Mission Statement
 
 This project starts with the premise that [kernel bugs have a very long
