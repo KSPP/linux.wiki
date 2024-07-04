@@ -1,2 +1,2 @@
 How do subpages work??
-[[link text here|Some/Where]]
+[[Some/Where|link text here]]
